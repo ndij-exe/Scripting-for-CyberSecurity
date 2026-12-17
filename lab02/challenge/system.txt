@@ -1,0 +1,3 @@
+codespaces-d314b5
+/bin/bash
+/home/codespace

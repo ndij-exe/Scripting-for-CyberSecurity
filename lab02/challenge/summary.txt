@@ -1,0 +1,6 @@
+Cybersecurity CLI Report
+User: codespace
+Host: 
+Directory: /workspaces/Scripting-for-CyberSecurity/lab02/challenge
+Python: /home/codespace/.python/current/bin/python3 
+Count: 6

@@ -1,0 +1,9 @@
+codespace
+codespaces-d314b5
+/workspaces/Scripting-for-CyberSecurity/lab02
+/bin/bash
+/home/codespace
+/home/codespace/.python/current/bin/python3
+/usr/bin/bash
+96
+7

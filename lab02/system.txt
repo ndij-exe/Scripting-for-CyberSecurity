@@ -1,4 +1,4 @@
 ndij.exe
-idk my hostname
+codespaces-d314b5
 14/9/25
 /Scripting-for-CyberSecurity/lab02
