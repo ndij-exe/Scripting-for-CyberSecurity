@@ -1,13 +1,19 @@
 File Triage Report
 
-
-Total Files: 22
-Total Directories: 1
+Total Files: 24
+Total Directories: 9
 Python Files: 2
 Shell Scripts: 1
 Log Files: 4
-Configuration Files: 4
-Empty Files: 0
+Configuration Files: 3
+Empty Files: 2
 Archives: 1
 
-Files Containing "admin": 32
+Files Containing "admin":
+./lab04-data/logs/auth.log
+./lab04-data/logs/access.log
+./lab04-data/backups/users.old
+./lab04-data/evidence/notes.txt
+./triage-report.txt
+
+Detected File Types in Evidence:
