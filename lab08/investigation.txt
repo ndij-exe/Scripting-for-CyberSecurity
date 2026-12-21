@@ -1,0 +1,4 @@
+IP               auth.log         access.log       firewall.log
+203.0.113.10     FOUND (15/0)     FOUND (21/0)     FOUND (1/0)
+198.51.100.24    FOUND (14/0)     FOUND (19/0)     FOUND (1/0)
+203.0.113.200    FOUND (5/0)      NOT FOUND (3)    FOUND (1/0)
