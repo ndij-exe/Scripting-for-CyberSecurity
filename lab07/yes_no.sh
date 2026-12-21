@@ -1,0 +1,11 @@
+#!/bin/bash
+
+read -p "Enter yes or no: " ANSWER
+
+if [ "$ANSWER_LOWER" = "yes" ]; then
+    echo "Confirmed."
+elif [ "$ANSWER_LOWER" = "no" ]; then
+    echo "Cancelled."
+else
+    echo "Unrecognised answer: '$ANSWER'"
+fi
