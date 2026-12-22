@@ -1,0 +1,62 @@
+A1
+Command: file exam-data/case/evidence/*
+Answer:
+exam-data/case/evidence/archive.zip:    Zip archive data, at least v2.0 to extract, compression method=deflate
+exam-data/case/evidence/empty.bin:      empty
+exam-data/case/evidence/image.png:      PNG image data, 1 x 1, 8-bit/color RGBA, non-interlaced
+exam-data/case/evidence/notes.txt:      ASCII text
+exam-data/case/evidence/passwords.txt:  ASCII text
+exam-data/case/evidence/readme.md:      ASCII text
+exam-data/case/evidence/suspicious.dat: ELF, unknown class 154
+
+A2
+Command: sha256sum exam/data/evidence/*
+Answer:
+4c25603189da855a2e0ce4704cceead19644a3378c15ce154773534be9e67040  exam-data/case/evidence/archive.zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  exam-data/case/evidence/empty.bin
+62d7693d527ce6e5cf4a4f54478b889fe3e01a144d09a0a0482ca512d4225b3a  exam-data/case/evidence/image.png
+8ec8ceec9c70cf7c7934f6ed0832ea0609e9cff50d4f871cc8332223e5cf30cb  exam-data/case/evidence/notes.txt
+eddfa3ed00f03f2000f32dc9df2c3c23705612880d60510ef862885969f9d44f  exam-data/case/evidence/passwords.txt
+252c8b4f506eca38cf742a017bd56fa2a0079bd89dbf00e2db962c631be3f4e3  exam-data/case/evidence/readme.md
+e1105562d3473531bf8157f2f95837c606bcfdca3b098026a2aceec4d3c783c0  exam-data/case/evidence/suspicious.dat
+
+B1
+Command: ./confcheck.sh exam-data/case/configs/app.conf
+	./confcheck.sh exam-data/case/backups/config.old
+	./confcheck.sh exam-data/case/configs/backup.conf
+Answers:
+File    : app.conf
+Port    : 8080
+Status  : unprivilaged port
+
+File    : config.old
+Port    : 80
+Status  : privilaged port
+
+File    : backup.conf
+Port    : none
+Status  : no port configured
+
+B2
+Command:
+Answers:
+
+B3:
+Command:./sweep.sh
+Answers:
+203.0.113.10 access.log 21
+203.0.113.10 auth.log 15
+203.0.113.10 firewall.log 1
+203.0.113.10 seen in 3 logs
+198.51.100.24 access.log 19
+198.51.100.24 auth.log 14
+198.51.100.24 firewall.log 1
+198.51.100.24 seen in 3 logs
+malicious.example seen in 0 logs
+bad-login.example seen in 0 logs
+44d88612fea8a8f36de82e1278abb02f seen in 0 logs
+203.0.113.200 auth.log 5
+203.0.113.200 firewall.log 1
+203.0.113.200 seen in 2 logs
+suspicious.example seen in 0 logs
+Total matching lines: 77
